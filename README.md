@@ -1,7 +1,7 @@
 # Dev-Domo — 당신의 바이브코더 친구
 
 > **로컬 우선(Local-First) AI-Native DevSecOps · 오픈소스 라이선스 · LLM FinOps 데스크톱 클라이언트**  
-> 공식 홈페이지: https://devdomo.pages.dev · 다운로드: [GitHub Releases](https://github.com/The-Antigravity-Team/dev-domo-releases/releases)
+> 공식 홈페이지: https://dev-domo.ban-gravity.com/ · 다운로드: [GitHub Releases](https://github.com/The-Antigravity-Team/dev-domo-releases/releases)
 
 ---
 
